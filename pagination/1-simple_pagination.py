@@ -4,6 +4,7 @@ import csv
 import math
 from typing import List, Tuple
 
+
 class Server:
     """
     Server class to paginate a database of popular baby names.
@@ -11,11 +12,9 @@ class Server:
 
     DATA_FILE = "Popular_Baby_Names.csv"
 
-
     def __init__(self):
         self.__dataset = None
 
-    
     def dataset(self) -> List[List]:
         """
         Cached dataset
@@ -29,7 +28,6 @@ class Server:
 
         return self.__dataset
 
-
     def index_range(self, page: int, page_size: int) -> Tuple[int, int]:
         """
         Return the start and end index for a given page.
@@ -42,7 +40,6 @@ class Server:
 
         return start, end
 
-
     def get_page(self, page: int = 1, page_size: int = 10) -> List[List]:
         """
         Return the rows of the requested page.
@@ -54,6 +51,7 @@ class Server:
         start, end = self.index_range(page, page_size)
 
         return self.dataset()[start:end]
+
 
 if __name__ == "__main__":
     server = Server()
