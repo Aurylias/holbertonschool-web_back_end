@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """
 Module that changes all topics of a school documents based on the name
 """
