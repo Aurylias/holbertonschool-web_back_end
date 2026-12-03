@@ -1,1 +1,2 @@
+// Start Mongo and show all databases
 show dbs
